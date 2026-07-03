@@ -21,7 +21,8 @@ Windows system files (`desktop.ini`) and shortcuts (`.lnk`) are automatically sk
 
 ## Usage
 
-\`\`\`bash
+\`\`\`
+bash
 # Organize the current folder
 python file_organizer.py
 
